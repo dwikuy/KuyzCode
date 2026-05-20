@@ -1,0 +1,29 @@
+{
+  "name": "kuyzcode",
+  "displayName": "KuyzCode — Full-Stack AI Agent",
+  "version": "1.0.0",
+  "description": "Unified full-stack AI engineering agent covering frontend design, backend, MySQL/PostgreSQL/MongoDB, testing/QA, security (OWASP), code review, CI/CD, Git workflow, real-time, file upload, i18n, accessibility, monorepo, and complete software delivery pipeline.",
+  "author": "KuyzCode",
+  "license": "MIT",
+  "homepage": "https://github.com/dwikuy/KuyzCode",
+  "keywords": [
+    "claude-code",
+    "agent-skill",
+    "full-stack",
+    "frontend",
+    "backend",
+    "mysql",
+    "testing",
+    "security",
+    "owasp",
+    "cicd",
+    "antigravity"
+  ],
+  "skills": [
+    {
+      "name": "kuyzcode",
+      "path": "skills/SKILL.md",
+      "description": "Unified full-stack AI engineering agent with 29 development phases"
+    }
+  ]
+}
